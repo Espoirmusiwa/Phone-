@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Mon Site</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            width: 100%;
+            height: 400px;
+            background: url('images/banner.jpg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .content {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 300px;
+            margin: 20px;
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px 0;
+        }
+
+        .card p {
+            padding: 0 15px 20px 15px;
+            color: #555;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        footer img {
+            width: 40px;
+            margin: 0 10px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenue sur Mon Site</h1>
+        <p>Votre endroit pour découvrir des choses incroyables</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="banner">
+        Découvrez l'Inspiration
+    </div>
+
+    <div class="content">
+        <div class="card">
+            <img src="images/photo1.jpg" alt="Photo 1">
+            <h3>Section 1</h3>
+            <p>Ceci est une description pour la première section de contenu.</p>
+        </div>
+        <div class="card">
+            <img src="images/photo2.jpg" alt="Photo 2">
+            <h3>Section 2</h3>
+            <p>Ceci est une description pour la deuxième section de contenu.</p>
+        </div>
+        <div class="card">
+            <img src="images/photo3.jpg" alt="Photo 3">
+            <h3>Section 3</h3>
+            <p>Ceci est une description pour la troisième section de contenu.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Suivez-nous :</p>
+        <img src="images/facebook.png" alt="Facebook">
+        <img src="images/twitter.png" alt="Twitter">
+        <img src="images/instagram.png" alt="Instagram">
+        <p>&copy; 2026 Mon Site. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
